@@ -30,8 +30,7 @@ public:
 
     vector<vector<int>> validArrangement(vector<vector<int>>& pairs) {
         const int e = pairs.size();
-        adj.reserve(e);
-        deg.reserve(e);
+        
     
         build_graph(pairs);
 
