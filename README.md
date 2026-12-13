@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1747-lexicographically-smallest-string-after-applying-operations](https://github.com/amansinghas1734/leetcode/tree/master/1747-lexicographically-smallest-string-after-applying-operations) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/amansinghas1734/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/amansinghas1734/leetcode/tree/master/1818-maximum-score-from-removing-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/amansinghas1734/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/amansinghas1734/leetcode/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/amansinghas1734/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/amansinghas1734/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
