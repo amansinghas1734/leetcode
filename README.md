@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/amansinghas1734/leetcode/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3797-design-spreadsheet](https://github.com/amansinghas1734/leetcode/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/amansinghas1734/leetcode/tree/master/3827-implement-router) |
+| [3842-toggle-light-bulbs](https://github.com/amansinghas1734/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/amansinghas1734/leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/amansinghas1734/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/amansinghas1734/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/amansinghas1734/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/amansinghas1734/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3748-sort-matrix-by-diagonals](https://github.com/amansinghas1734/leetcode/tree/master/3748-sort-matrix-by-diagonals) |
+| [3842-toggle-light-bulbs](https://github.com/amansinghas1734/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/amansinghas1734/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/amansinghas1734/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -638,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3788-maximum-unique-subarray-sum-after-deletion](https://github.com/amansinghas1734/leetcode/tree/master/3788-maximum-unique-subarray-sum-after-deletion) |
 | [3797-design-spreadsheet](https://github.com/amansinghas1734/leetcode/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/amansinghas1734/leetcode/tree/master/3827-implement-router) |
+| [3842-toggle-light-bulbs](https://github.com/amansinghas1734/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/amansinghas1734/leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3934-smallest-unique-subarray](https://github.com/amansinghas1734/leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Matrix
@@ -996,6 +999,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/amansinghas1734/leetcode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3790-fruits-into-baskets-ii](https://github.com/amansinghas1734/leetcode/tree/master/3790-fruits-into-baskets-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/amansinghas1734/leetcode/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
+| [3842-toggle-light-bulbs](https://github.com/amansinghas1734/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
