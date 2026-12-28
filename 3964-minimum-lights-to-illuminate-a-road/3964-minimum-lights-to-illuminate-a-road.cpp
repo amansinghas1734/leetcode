@@ -36,7 +36,7 @@ public:
                 else{
                     ans+=(d/3+1);
                 }
-                i=j!=n?j-1:j;
+                i=j;
             }
         }
         return ans;
