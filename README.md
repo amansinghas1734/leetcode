@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amansinghas1734/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/amansinghas1734/leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/amansinghas1734/leetcode/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3531-count-covered-buildings](https://github.com/amansinghas1734/leetcode/tree/master/3531-count-covered-buildings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/amansinghas1734/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/amansinghas1734/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/amansinghas1734/leetcode/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/amansinghas1734/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/amansinghas1734/leetcode/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3562-maximum-profit-from-trading-stocks-with-discounts](https://github.com/amansinghas1734/leetcode/tree/master/3562-maximum-profit-from-trading-stocks-with-discounts) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/amansinghas1734/leetcode/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3618-find-the-original-typed-string-ii](https://github.com/amansinghas1734/leetcode/tree/master/3618-find-the-original-typed-string-ii) |
@@ -714,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/amansinghas1734/leetcode/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/amansinghas1734/leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
 | [3307-find-the-maximum-sum-of-node-values](https://github.com/amansinghas1734/leetcode/tree/master/3307-find-the-maximum-sum-of-node-values) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/amansinghas1734/leetcode/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3601-find-the-k-th-character-in-string-game-ii](https://github.com/amansinghas1734/leetcode/tree/master/3601-find-the-k-th-character-in-string-game-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/amansinghas1734/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -796,6 +799,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/amansinghas1734/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/amansinghas1734/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Memoization
 |  |
 | ------- |
@@ -858,6 +862,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2162-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/amansinghas1734/leetcode/tree/master/2162-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/amansinghas1734/leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/amansinghas1734/leetcode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 ## Depth-First Search
 |  |
@@ -1211,6 +1216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/amansinghas1734/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/amansinghas1734/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/amansinghas1734/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/amansinghas1734/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Least Common Multiple
 |  |
 | ------- |
