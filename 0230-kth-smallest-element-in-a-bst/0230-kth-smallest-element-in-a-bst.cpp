@@ -19,8 +19,8 @@ public:
         }
         if(r->left)
         dfs(r->left,k);
-        c++;
-        if(k==c){
+        k--;
+        if(k==0){
             ans=r->val;
             return;
         }
