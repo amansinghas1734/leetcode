@@ -11,21 +11,25 @@
  */
 class Solution {
 public:
-    int kthSmallest(TreeNode* root, int k) {
-        stack<TreeNode*> s;
-        while(k>0){
-            while(root){
-                s.push(root);
-                root=root->left;
-            }
-            k--;
-            TreeNode* x=s.top();
-            if(k==0){
-                return x->val;
-            }
-            s.pop();
-            root=x->right;
+    int ans=-1;
+    int c=0;
+    void dfs(TreeNode* r, int& k){
+        if(!r){
+            return;
         }
-        return -1;
+        if(r->left)
+        dfs(r->left,k);
+        c++;
+        if(k==c){
+            ans=r->val;
+            return;
+        }
+        if(r->right)
+        dfs(r->right,k);
+        return;
+    }
+    int kthSmallest(TreeNode* root, int k) {
+        dfs(root,k);
+        return ans;
     }
 };
