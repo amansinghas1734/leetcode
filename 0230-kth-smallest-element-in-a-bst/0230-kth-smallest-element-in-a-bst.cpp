@@ -12,7 +12,6 @@
 class Solution {
 public:
     int ans=-1;
-    int c=0;
     void dfs(TreeNode* r, int& k){
         if(!r){
             return;
